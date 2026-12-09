@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TACoS @ ICLR 2027</title>
+<meta name="claude:search" content="Website of the ICLR 2027 workshop Trusting AI Co-Scientists in Experimental Life Sciences (TACoS), San Francisco, April 2027. One long page with the call for papers, five submission tracks, important dates, tentative schedule, invited speakers and organizers. Off-white and dark green with a serif display face and hairline rules, light and dark mode. A workshop homepage or conference landing page.">
+<meta name="description" content="TACoS is an ICLR 2027 workshop on when and how to trust AI co-scientists in experimental life science. San Francisco, 29 or 30 April 2027. Submissions due 1 February 2027.">
+<meta property="og:title" content="Trusting AI Co-Scientists in Experimental Life Sciences (TACoS) @ ICLR 2027">
+<meta property="og:description" content="An evaluation-first ICLR 2027 workshop on AI agents that work with scientists at the bench. Submissions due 1 February 2027.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231f5d47'/%3E%3Cpath d='M8 9h16v4h-6v11h-4V13H8z' fill='%23fbfbf8'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,600;6..96,700&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{ /* Layout: the Petroni Lab site's system. One 1040px column, serif display over sans body, hairline rules between sections, one green accent. */
+  color-scheme:light; --bg:#fbfbf8; --surface:#ffffff; --panel:#f4f4f0; --ink:#131715; --muted:#666d68; --line:#e4e7e1; --line-strong:#cfd5ce; --accent:#1f5d47; --header-bg:rgba(251,251,248,.94);
+  --display:"Bodoni Moda","Bodoni 72",Didot,Georgia,serif; --body:"Public Sans","Helvetica Neue",Arial,sans-serif; }
+@media (prefers-color-scheme:dark){ :root:not([data-theme="light"]){ color-scheme:dark; --bg:#0f1412; --surface:#161c19; --panel:#1b221f; --ink:#f4f2ea; --muted:#adb6b0; --line:#2a332e; --line-strong:#435049; --accent:#8fd0ad; --header-bg:rgba(15,20,18,.92); } }
+:root[data-theme="dark"]{ color-scheme:dark; --bg:#0f1412; --surface:#161c19; --panel:#1b221f; --ink:#f4f2ea; --muted:#adb6b0; --line:#2a332e; --line-strong:#435049; --accent:#8fd0ad; --header-bg:rgba(15,20,18,.92); }
+*{box-sizing:border-box} html{scroll-behavior:smooth;scroll-padding-top:5.5rem}
+body{margin:0;font-family:var(--body);color:var(--ink);background:var(--bg);line-height:1.6;-webkit-text-size-adjust:100%}
+a{color:inherit;text-decoration:none} a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+h1,h2,h3{margin:0;font-family:var(--display);font-weight:700;letter-spacing:-.04em;line-height:1;text-wrap:balance}
+h2{font-size:clamp(1.7rem,3.2vw,2.45rem);margin-bottom:1.25rem} h3{font-size:1.2rem;letter-spacing:-.02em;line-height:1.15}
+p{margin:0 0 1rem;max-width:44rem} .muted{color:var(--muted)} .nb{white-space:nowrap}
+.wrap{width:min(1040px,calc(100vw - 2rem));margin:0 auto}
+section .wrap{padding:3rem 0 2.5rem;border-top:1px solid var(--line)}
+.kicker{display:block;font-size:.78rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.text a{color:var(--accent);text-decoration:underline;text-underline-offset:.18em}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.site-header{position:sticky;top:0;z-index:10;background:var(--header-bg);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.site-header .wrap{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.6rem 1rem;min-height:4.5rem;padding:.75rem 0}
+.brand{font-family:var(--display);font-size:1.28rem;font-weight:700;letter-spacing:-.03em;white-space:nowrap}
+.brand span{font-family:var(--body);font-size:.85rem;font-weight:500;letter-spacing:0;color:var(--muted);margin-left:.5rem}
+.controls{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1rem}
+.nav{display:flex;flex-wrap:wrap;gap:.35rem 1rem;font-size:.95rem;color:var(--muted)}
+.nav a:hover{color:var(--ink)}
+.theme-toggle{appearance:none;margin:0;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);padding:.48rem .8rem;font:inherit;font-size:.88rem;line-height:1;cursor:pointer;display:inline-flex;align-items:center;gap:.48rem}
+.theme-toggle::before{content:"";width:.58rem;height:.58rem;border-radius:999px;background:var(--accent)}
+.theme-toggle:hover{border-color:var(--line-strong)}
+</style>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="#top">TACoS <span>ICLR 2027</span></a>
+    <div class="controls">
+      <nav class="nav" aria-label="Sections">
+        <a href="#about">About</a>
+        <a href="#cfp">Call for papers</a>
+        <a href="#dates">Dates</a>
+        <a href="#schedule">Schedule</a>
+        <a href="#speakers">Speakers</a>
+        <a href="#organizers">Organizers</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="theme-toggle" id="theme-toggle" type="button">Dark mode</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+<style>
+.hero{padding:4.5rem 0 2.5rem}
+.eyebrow{display:inline-block;font-size:.82rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.hero h1{margin-top:.9rem;font-size:clamp(2.4rem,5.6vw,4.1rem);line-height:.98;max-width:17ch}
+.hero-top{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2rem 3rem;align-items:center}
+.hero-art{display:block;width:clamp(220px,30vw,360px);height:auto}
+@media (max-width:820px){.hero-top{grid-template-columns:1fr}.hero-art{width:min(240px,60vw);order:-1}}
+.hero .lede{max-width:40rem;margin:1.3rem 0 0;font-size:1.12rem;color:var(--muted)}
+.hero-links{display:flex;flex-wrap:wrap;align-items:center;gap:.75rem 1.1rem;margin-top:1.5rem;font-size:.96rem;font-weight:600}
+.cta-link{display:inline-flex;align-items:center;gap:.5rem;border:1px solid var(--line-strong);border-radius:999px;padding:.55rem 1.1rem;color:var(--accent)}
+.cta-link::after{content:"\2192"}
+.cta-link:hover{border-color:var(--accent);background:var(--panel)}
+.hero-links span{font-weight:400;color:var(--muted)}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.25rem 2rem;margin:3rem 0 0;padding-top:1.5rem;border-top:1px solid var(--line)}
+.facts dd{margin:.35rem 0 0;font-family:var(--display);font-weight:600;font-size:1.3rem;letter-spacing:-.02em;line-height:1.15}
+@media (max-width:820px){.facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:440px){.facts{grid-template-columns:1fr}}
+</style>
+<div class="hero">
+  <div class="wrap">
+    <div class="hero-top">
+      <div>
+    <span class="eyebrow">ICLR 2027 Workshop</span>
+    <h1>Trusting AI <span class="nb">Co-Scientists</span> in Experimental Life Sciences</h1>
+    <p class="lede">AI co-scientists are entering the wet lab. Trust is part of what makes science science. How do they earn it?</p>
+    <div class="hero-links">
+      <a class="cta-link" href="#cfp">Call for papers</a>
+      <span>Submissions open on OpenReview in mid-December.</span>
+    </div>
+      </div>
+      <img class="hero-art" src="img/taco.png" alt="" onerror="this.remove()">
+    </div>
+    <dl class="facts">
+      <div><dt class="kicker">When</dt><dd>29 or 30 April 2027</dd></div>
+      <div><dt class="kicker">Where</dt><dd>San Francisco, in person</dd></div>
+      <div><dt class="kicker">Submission deadline</dt><dd>1 February 2027</dd></div>
+      <div><dt class="kicker">Notification</dt><dd>23 February 2027</dd></div>
+    </dl>
+  </div>
+</div>
+
+<style>
+.about{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:2.5rem 3.5rem}
+.questions{list-style:none;margin:0;padding:0;counter-reset:q}
+.questions li{counter-increment:q;padding:1rem 0;border-top:1px solid var(--line)}
+.questions li:first-child{border-top:0;padding-top:0}
+.questions h3::before{content:counter(q,decimal-leading-zero);margin-right:.7rem;color:var(--accent);font-family:var(--body);font-size:.85rem;font-weight:700;letter-spacing:0;vertical-align:middle}
+.questions p{margin:.4rem 0 0;color:var(--muted);font-size:.97rem}
+@media (max-width:820px){.about{grid-template-columns:1fr}}
+</style>
+<section id="about">
+  <div class="wrap">
+    <h2>About</h2>
+    <div class="about">
+      <div>
+        <p>For two years, AI agents in science were a promise. In May 2026, three Nature papers reported agent systems that generated hypotheses, designed experiments and produced findings, some of them validated at the bench. Whether AI agents can contribute to experimental discovery has been answered, at least in part.</p>
+        <p>The open questions are now scientific in the strict sense. How good are these systems once the curated demonstrations are set aside? How do we evaluate them without fooling ourselves? When a co-scientist proposes a hypothesis, how confident should a researcher be before committing reagents, animals, months and money to testing it? Do these systems know what they do not know?</p>
+        <p>TACoS is an evaluation-first workshop on AI agents that work with scientists in life-science discovery. The wet lab is the arbiter: a hypothesis matters here to the extent that it can be, or has been, tested at the bench. We give experimentalists an equal voice, treat negative results as first-class contributions, and ask every submission to state how far its claims have been validated.</p>
+      </div>
+      <ol class="questions" aria-label="The four questions of the program">
+        <li><h3>Capability</h3><p>What can AI co-scientists do today, and where does the frontier in experimental life science collapse?</p></li>
+        <li><h3>Evaluation</h3><p>What does rigorous evaluation look like beyond question answering and retrospective tasks: falsifiability, calibrated confidence, prospective validation, resistance to benchmark gaming?</p></li>
+        <li><h3>Collaboration</h3><p>How should judgment, uncertainty, verification and accountability be shared? What would convince an experimentalist to act on a machine-generated hypothesis?</p></li>
+        <li><h3>Consequences</h3><p>How does the AI co-scientist change validation, auditing, credit, authorship and peer review?</p></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<style>
+.tracks{list-style:none;margin:1.5rem 0 0;padding:0}
+.tracks li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.2rem 2rem;padding:1rem 0;border-top:1px solid var(--line)}
+.tracks li:last-child{border-bottom:1px solid var(--line)}
+.tracks .kicker{grid-column:1/-1}
+.tracks h3{font-size:1.3rem}
+.tracks .len{font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap;align-self:baseline}
+.tracks p{grid-column:1/-1;margin:.15rem 0 0;color:var(--muted);font-size:.97rem;max-width:46rem}
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2.5rem 3.5rem;margin-top:2.75rem}
+.cols h3{font-size:1.46rem;margin-bottom:.9rem}
+.cols ul{margin:0;padding-left:1.1rem} .cols li{margin-bottom:.55rem} .cols li::marker{color:var(--line-strong)}
+@media (max-width:760px){.cols{grid-template-columns:1fr}.tracks li{grid-template-columns:1fr}}
+</style>
+<section id="cfp">
+  <div class="wrap text">
+    <h2>Call for papers</h2>
+    <p>We invite non-archival contributions from machine-learning researchers and from experimental and computational biologists. There are five tracks.</p>
+    <ol class="tracks">
+      <li><span class="kicker">Track 1</span><h3>ML methods: building AI co-scientists</h3><span class="len">up to 8 pages</span><p>Methods, systems and evaluations of scientific agents, including datasets and benchmarks tied to bench validation.</p></li>
+      <li><span class="kicker">Track 2</span><h3>Experimental applications: AI co-scientists in the lab</h3><span class="len">up to 4 pages</span><p>Reports from wet-lab and computational biologists on how agents were, or were not, useful in real discovery.</p></li>
+      <li><span class="kicker">Track 3</span><h3>Negative results and failure analyses: when AI co-scientists fail</h3><span class="len">up to 4 pages</span><p>Rigorous accounts of where an agent failed, was confidently wrong, or did not survive experimental validation. State the input, the system, and the expected and observed outcome.</p></li>
+      <li><span class="kicker">Track 4</span><h3>Position papers: what biology needs from AI agents</h3><span class="len">up to 4 pages</span><p>For example, what experimentalists need agents to do that ML is not yet prioritizing.</p></li>
+      <li><span class="kicker">Track 5</span><h3>Demos: agents in action</h3><span class="len">live or recorded</span><p>Demonstrations of agents in discovery workflows.</p></li>
+    </ol>
+    <p class="muted" style="margin-top:1rem">Page limits exclude references and appendices. Tracks 2 to 4 form the ICLR tiny/short-paper track. It is meant for work that is less than a full conference paper, such as a simple unpublished idea or a re-analysis of a published co-scientist claim, and for authors outside the ML publication circuit. One contributed talk is reserved for it.</p>
+
+    <div class="cols">
+      <div>
+        <h3>Topics</h3>
+        <ul>
+          <li>AI agents for scientific discovery in the life sciences</li>
+          <li>Wet-lab and lab-in-the-loop agents</li>
+          <li>Hypothesis generation, prioritization and falsification</li>
+          <li>Multimodal data analysis and evidence-grounded, statistically literate reasoning</li>
+          <li>Uncertainty quantification and calibration for agent-generated hypotheses</li>
+          <li>Evaluation, benchmarking and auditing of scientific agents, including critiques of current benchmarks</li>
+          <li>Human-AI collaboration and shared decisions under uncertainty</li>
+          <li>Physical AI, robotics, machine-actionable protocols and experimental automation</li>
+          <li>Negative results, failure modes and limits of current systems</li>
+        </ul>
+        <p class="muted" style="margin-top:1.1rem;font-size:.95rem">Out of scope: biological foundation models studied in isolation, and clinical decision support or general biomedical LLMs that are not part of a discovery workflow. Purely retrospective benchmarks are welcome when they state that limitation and argue toward wet-lab validation.</p>
+      </div>
+      <div>
+        <h3>Before you submit</h3>
+        <ul>
+          <li><strong>Format.</strong> One PDF in the ICLR 2027 LaTeX style (single column). The style files are linked from the <a href="https://iclr.cc/Conferences/2027/AuthorGuidelines">ICLR 2027 author guidelines</a>.</li>
+          <li><strong>Non-archival.</strong> Papers already published or accepted at ML venues, including the ICLR 2027 main track, are not eligible unless substantially extended. Work under review elsewhere is welcome where that venue allows it.</li>
+          <li><strong>Double-blind review</strong> on OpenReview, with three reviews per paper.</li>
+          <li><strong>Reciprocal reviewing.</strong> One author of each submission reviews up to three papers.</li>
+          <li><strong>Validation statement.</strong> Every submission states its validation level (retrospective, held-out data, prospective in silico, or prospective wet lab) and whether it reports calibrated confidence.</li>
+          <li><strong>LLM use.</strong> We follow the ICLR 2027 policies on LLM usage. Disclose how LLMs were used, including to propose hypotheses, design experiments or interpret results. AI systems are welcome as objects of study and in demos, but cannot be primary authors or reviewers. AI-generated papers are not accepted, and short-track papers must be primarily human-authored.</li>
+          <li><strong>Review criteria.</strong> Rigor, novelty, relevance to the trust and evaluation focus, and the credibility of any wet-lab or prospective validation. Honest negative results count as much as positive demonstrations.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="cols">
+      <div>
+        <h3>Presentation and awards</h3>
+        <p>Accepted work is presented in person as posters, with a small number selected for oral and spotlight talks. We will highlight a best paper, a best experimental contribution and a student award. Accepted papers and posters will be available on OpenReview and on this site, and talks and the panel will be recorded.</p>
+      </div>
+      <div>
+        <h3>Travel support</h3>
+        <p>Authors who need support can apply for ICLR Financial Assistance. Notifications go out on 23 February to leave time for visa letters and for those applications. We are also seeking sponsors for a small number of travel subsidies for experimentalists and students. These are not confirmed yet.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.dates{margin:0;max-width:46rem}
+.dates div{display:grid;grid-template-columns:13rem minmax(0,1fr);gap:.2rem 1.5rem;padding:.8rem 0;border-top:1px solid var(--line)}
+.dates div:last-child{border-bottom:1px solid var(--line)}
+.dates dt{font-weight:600;font-variant-numeric:tabular-nums}
+.dates dd{margin:0;color:var(--muted)}
+.dates .key dt{color:var(--accent)} .dates .key dd{color:var(--ink);font-weight:600}
+@media (max-width:520px){.dates div{grid-template-columns:1fr}}
+</style>
+<section id="dates">
+  <div class="wrap">
+    <h2>Important dates</h2>
+    <dl class="dates">
+      <div><dt>Mid-December 2026</dt><dd>Submissions open on OpenReview</dd></div>
+      <div class="key"><dt>1 February 2027</dt><dd>Submission deadline</dd></div>
+      <div class="key"><dt>23 February 2027</dt><dd>Notification to authors</dd></div>
+      <div><dt>26 February 2027</dt><dd>Accepted papers public on OpenReview</dd></div>
+      <div><dt>15 March 2027</dt><dd>Talk titles and schedule on this site</dd></div>
+      <div><dt>25 March 2027</dt><dd>Camera-ready versions due</dd></div>
+      <div class="key"><dt>29 or 30 April 2027</dt><dd>Workshop in San Francisco. ICLR assigns the day.</dd></div>
+    </dl>
+    <p class="muted" style="margin-top:1rem;font-size:.95rem">All deadlines are Anywhere on Earth (AoE).</p>
+  </div>
+</section>
+
+<style>
+.bet{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:2rem 3.5rem}
+.steps{list-style:none;margin:0;padding:0;counter-reset:s}
+.steps li{counter-increment:s;display:grid;grid-template-columns:2.2rem 1fr;padding:.85rem 0;border-top:1px solid var(--line)}
+.steps li:last-child{border-bottom:1px solid var(--line)}
+.steps li::before{content:counter(s,decimal-leading-zero);color:var(--accent);font-size:.85rem;font-weight:700;line-height:1.9}
+@media (max-width:760px){.bet{grid-template-columns:1fr}}
+</style>
+<section id="bet">
+  <div class="wrap">
+    <h2>Bet on the bench</h2>
+    <div class="bet">
+      <div>
+        <p>Our signature session is a live forecasting round on hypotheses that are still being tested in the lab. The archived forecasts give a first public calibration record for human and machine confidence.</p>
+        <p class="muted">We will invite hypotheses from authors of accepted experimental-track papers and from builders of co-scientist systems. Details will follow with the notifications.</p>
+      </div>
+      <ol class="steps">
+        <li><span>Authors pre-register a hypothesis whose experiment is not finished, and pitch it in two minutes.</span></li>
+        <li><span>The room, panelists included, forecasts the probability that it survives the experiment, next to the confidence reported by the AI system that produced it.</span></li>
+        <li><span>Forecasters say what evidence would change their bet.</span></li>
+        <li><span>Forecasts are archived and resolved on this site as bench results arrive.</span></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<style>
+.sched{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2rem 3.5rem}
+.sched .kicker{margin-bottom:.6rem}
+.slots{list-style:none;margin:0;padding:0}
+.slots li{display:grid;grid-template-columns:7rem 1fr;gap:.75rem;padding:.65rem 0;border-top:1px solid var(--line)}
+.slots li:last-child{border-bottom:1px solid var(--line)}
+.slots time{color:var(--muted);font-variant-numeric:tabular-nums;font-size:.95rem;line-height:1.7}
+.slots b{font-weight:600}
+.slots .break{color:var(--muted)}
+@media (max-width:760px){.sched{grid-template-columns:1fr}}
+</style>
+<section id="schedule">
+  <div class="wrap">
+    <h2>Schedule</h2>
+    <p class="muted">Tentative. Talk titles and the final order will be posted by 15 March 2027. Times are local (Pacific).</p>
+    <div class="sched">
+      <div>
+        <span class="kicker">Morning</span>
+        <ul class="slots">
+          <li><time>08:30–08:40</time><span>Opening remarks</span></li>
+          <li><time>08:40–09:25</time><span><b>Keynote:</b> Marinka Zitnik</span></li>
+          <li><time>09:25–09:55</time><span><b>Invited talk:</b> Ross King</span></li>
+          <li><time>09:55–10:25</time><span>Best paper talks and short-paper oral</span></li>
+          <li><time>10:25–11:15</time><span>Poster session 1 and coffee</span></li>
+          <li><time>11:15–12:00</time><span><b>Keynote:</b> Sarah Teichmann</span></li>
+          <li><time>12:00–12:30</time><span><b>Invited talk:</b> Julio Saez-Rodriguez</span></li>
+          <li><time>12:30–12:50</time><span>Contributed oral talks</span></li>
+          <li><time>12:50–13:50</time><span class="break">Lunch</span></li>
+        </ul>
+      </div>
+      <div>
+        <span class="kicker">Afternoon</span>
+        <ul class="slots">
+          <li><time>13:50–14:40</time><span><b>Bet on the bench:</b> live forecasting</span></li>
+          <li><time>14:40–15:30</time><span>Poster session 2, live demos and coffee</span></li>
+          <li><time>15:30–16:00</time><span><b>Invited talk:</b> James Zou</span></li>
+          <li><time>16:00–16:20</time><span>Spotlight talks</span></li>
+          <li><time>16:20–17:20</time><span><b>Panel:</b> What would convince a biologist to trust an AI co-scientist? Moderated by Florian Jug.</span></li>
+          <li><time>17:20–17:30</time><span>Awards and closing remarks</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.people{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.9rem 2.5rem}
+.people li{display:grid;grid-template-columns:120px minmax(0,1fr);gap:1.1rem;align-items:center;padding:.85rem 0}
+.photo{position:relative;aspect-ratio:1/1;overflow:hidden;border-radius:10px;background:var(--panel);display:grid;place-items:center;font-family:var(--display);font-weight:600;font-size:1.6rem;letter-spacing:-.02em;color:var(--line-strong)}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 38%}
+.people .kicker{color:var(--accent);margin-bottom:.45rem}
+.people h3{font-size:1.46rem;letter-spacing:-.04em;line-height:1}
+.people .aff{margin:.5rem 0 0;color:var(--muted);font-size:.97rem;line-height:1.4}
+.people .bio{margin:.45rem 0 0;color:var(--muted);font-size:.93rem;line-height:1.45}
+.people.org{grid-template-columns:repeat(3,minmax(0,1fr));gap:.4rem 2rem}
+.people.org li{grid-template-columns:84px minmax(0,1fr);gap:.9rem}
+.people.org h3{font-size:1.22rem}
+.people.org .photo{font-size:1.2rem}
+@media (max-width:900px){.people,.people.org{grid-template-columns:1fr}}
+@media (max-width:420px){.people li{grid-template-columns:88px minmax(0,1fr)}}
+</style>
+<section id="speakers">
+  <div class="wrap">
+    <h2>Speakers and panelists</h2>
+    <ul class="people">
+      <li><div class="photo" aria-hidden="true">MZ<img src="img/marinka-zitnik.jpg" alt="" loading="lazy" onerror="this.remove()"></div><div><span class="kicker">Keynote</span><h3>Marinka Zitnik</h3><p class="aff">Harvard University</p><p class="bio">Builds agentic AI systems for biomedical discovery that generate, evaluate and prioritise hypotheses together with researchers.</p></div></li>
+      <li><div class="photo" aria-hidden="true">ST<img src="img/sarah-teichmann.jpg" alt="" loading="lazy" onerror="this.remove()"></div><div><span class="kicker">Keynote</span><h3>Sarah Teichmann</h3><p class="aff">University of Cambridge and GSK</p><p class="bio">Co-founder of the Human Cell Atlas. Combines wet-lab single-cell genomics and spatial biology with computational modelling.</p></div></li>
+      <li><div class="photo" aria-hidden="true">RK<img src="img/ross-king.jpg" alt="" loading="lazy" onerror="this.remove()"></div><div><span class="kicker">Invited talk</span><h3>Ross King</h3><p class="aff">Chalmers University of Technology and University of Cambridge</p><p class="bio">Originated the Robot Scientist concept and leads work on closing the loop of automated scientific discovery.</p></div></li>
+      <li><div class="photo" aria-hidden="true">JS<img src="img/julio-saez-rodriguez.jpg" alt="" loading="lazy" onerror="this.remove()"></div><div><span class="kicker">Invited talk</span><h3>Julio Saez-Rodriguez</h3><p class="aff">EMBL-EBI and Heidelberg University</p><p class="bio">Works in systems biomedicine, linking omics, mechanistic knowledge and perturbation experiments. Co-directs the DREAM Challenges.</p></div></li>
+      <li><div class="photo" aria-hidden="true">JZ<img src="img/james-zou.jpg" alt="" loading="lazy" onerror="this.remove()"></div><div><span class="kicker">Invited talk</span><h3>James Zou</h3><p class="aff">Stanford University</p><p class="bio">Develops AI agents for scientific discovery and biomedical research. His group created Virtual Lab, a multi-agent framework of AI scientists.</p></div></li>
+      <li><div class="photo" aria-hidden="true">CB<img src="img/charlotte-bunne.jpg" alt="" loading="lazy" onerror="this.remove()"></div><div><span class="kicker">Panelist</span><h3>Charlotte Bunne</h3><p class="aff">EPFL</p><p class="bio">Leads the Artificial Intelligence in Molecular Medicine lab, modelling cellular mechanisms and perturbation responses.</p></div></li>
+      <li><div class="photo" aria-hidden="true">JP<img src="img/jonathan-pritchard.jpg" alt="" loading="lazy" onerror="this.remove()"></div><div><span class="kicker">Panelist</span><h3>Jonathan Pritchard</h3><p class="aff">Stanford University</p><p class="bio">Studies how genetic variation shapes phenotypes, across experimental and computational biology. Co-author of Paper2Agent.</p></div></li>
+    </ul>
+  </div>
+</section>
+
+<section id="organizers">
+  <div class="wrap">
+    <h2>Organizers</h2>
+    <ul class="people org">
+      <li><div class="photo" aria-hidden="true">VG<img src="img/valentina-giunchiglia.jpg" alt="" loading="lazy" onerror="this.remove()"></div><div><h3>Valentina Giunchiglia</h3><p class="aff">Genentech and Stanford University</p></div></li>
+      <li><div class="photo" aria-hidden="true">FJ<img src="img/florian-jug.jpg" alt="" loading="lazy" onerror="this.remove()"></div><div><h3>Florian Jug</h3><p class="aff">Human Technopole</p></div></li>
+      <li><div class="photo" aria-hidden="true">AK<img src="img/anna-kreshuk.jpg" alt="" loading="lazy" onerror="this.remove()"></div><div><h3>Anna Kreshuk</h3><p class="aff">EMBL Heidelberg</p></div></li>
+      <li><div class="photo" aria-hidden="true">FP<img src="img/fabio-petroni.jpg" alt="" loading="lazy" onerror="this.remove()"></div><div><h3>Fabio Petroni</h3><p class="aff">EMBL Rome</p></div></li>
+      <li><div class="photo" aria-hidden="true">OQ<img src="img/owen-queen.jpg" alt="" loading="lazy" onerror="this.remove()"></div><div><h3>Owen Queen</h3><p class="aff">Stanford University</p></div></li>
+      <li><div class="photo" aria-hidden="true">LS<img src="img/luigi-sigillo.jpg" alt="" loading="lazy" onerror="this.remove()"></div><div><h3>Luigi Sigillo</h3><p class="aff">EMBL Rome</p></div></li>
+      <li><div class="photo" aria-hidden="true">OS<img src="img/ola-spjuth.jpg" alt="" loading="lazy" onerror="this.remove()"></div><div><h3>Ola Spjuth</h3><p class="aff">Uppsala University, SciLifeLab and Pixl Bio</p></div></li>
+    </ul>
+    <p class="muted" style="margin-top:1.5rem;font-size:.95rem">Organizers give no invited talks, and neither they nor their students or postdocs submit papers to the workshop.</p>
+  </div>
+</section>
+
+<style>
+.contact{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2rem 3.5rem}
+.contact h2{margin-bottom:.8rem}
+.footer{padding:1rem 0 2rem;color:var(--muted);font-size:.92rem}
+.footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.75rem 1rem;padding-top:1rem;border-top:1px solid var(--line)}
+.footer a:hover{color:var(--ink)}
+@media (max-width:760px){.contact{grid-template-columns:1fr}}
+</style>
+<section id="contact">
+  <div class="wrap text">
+    <div class="contact">
+      <div>
+        <h2>Contact</h2>
+        <p>Questions about submissions, the program or attending: write to <a href="mailto:tacos-iclr2027@googlegroups.com">tacos-iclr2027@googlegroups.com</a>.</p>
+      </div>
+      <div>
+        <h2>Sponsors</h2>
+        <p>We are looking for sponsors to support travel for experimentalists and students, speaker costs and the awards. If your organization would like to help, please get in touch.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <span>TACoS, a workshop at ICLR 2027, San Francisco</span>
+    <a href="https://iclr.cc/Conferences/2027">iclr.cc</a>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var root = document.documentElement, btn = document.getElementById('theme-toggle'), saved = null;
+  try { saved = localStorage.getItem('tacos-theme'); } catch (e) {}
+  if (saved === 'dark' || saved === 'light') root.setAttribute('data-theme', saved);
+  function isDark() {
+    var t = root.getAttribute('data-theme');
+    return t ? t === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+  }
+  function label() { btn.textContent = isDark() ? 'Light mode' : 'Dark mode'; }
+  btn.addEventListener('click', function () {
+    var next = isDark() ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('tacos-theme', next); } catch (e) {}
+    label();
+  });
+  label();
+})();
+</script>
+</body>
+</html>
