@@ -11,6 +11,7 @@ Speakers and panelists
   julio-saez-rodriguez.jpg
   james-zou.jpg
   charlotte-bunne.jpg
+  annalisa-pawlosky.jpg
   jonathan-pritchard.jpg
 
 Organizers
